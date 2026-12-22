@@ -1,0 +1,14 @@
+src/data/publications.json
+  h_0f206e897c097a 2-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "d247f52e798e98dc0671b02aa940819ced8f9d15",
+  "prompts": {},
+  "humans": {
+    "h_0f206e897c097a": {
+      "author": "sitabulaixizawaluduo <ljl2020110773@gmail.com>"
+    }
+  }
+}
