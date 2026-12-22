@@ -6,5 +6,9 @@
   {
     "title": "只传 2% 的权重，为什么同步仍然可能很慢？",
     "href": "https://zhuanlan.zhihu.com/p/2080327921844105284"
+  },
+  {
+    "title": "多模态 Agent RL 的系统设计与优化",
+    "href": "https://zhuanlan.zhihu.com/p/2117297052774295523"
   }
 ]

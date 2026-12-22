@@ -1,5 +1,33 @@
 [
   {
+    "image": "img/areal/SWE-Growth.png",
+    "meta": "2026 · Paper",
+    "title": "SWE-growth: Teacher-Guided Adaptive Self-Play for Software Engineering Agents",
+    "abstract": "A teacher-guided adaptive self-play framework that turns all-fail software repair tasks into verified SFT and RL supervision while adapting task generation to the student's evolving capability — improving Qwen3-Coder-30B-A3B-Instruct from 27.7% to 31.7% on SWE-bench Pro and from 11.0% to 17.2% on TerminalBench 2.1.",
+    "actions": [
+      {
+        "label": "Read paper",
+        "href": "https://arxiv.org/abs/2611.23876"
+      }
+    ]
+  },
+  {
+    "image": "img/areal/AReaL-RSI.png",
+    "meta": "2026 · Paper",
+    "title": "AReaL-RSI: Adaptive Scaling and Coordination of Recursive Self-Improvement",
+    "abstract": "A framework for organizing a persistent research team of agents without updating backbone LLM weights, combining leader-guided orientation, conditional memory sharing, and cross-campaign evidence-based review — boosting Terminal Bench by +2.2 pts and mean KernelBench speedup by 32.2–36.8%.",
+    "actions": [
+      {
+        "label": "Read paper",
+        "href": "https://arxiv.org/abs/2610.18083"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/areal-project/AReaL-RSI"
+      }
+    ]
+  },
+  {
     "image": "img/areal/DTE.png",
     "meta": "2026 · Paper",
     "title": "AReaL-DTE: Sparse Policy-Weight Transfer for Online Agentic Reinforcement Learning",
