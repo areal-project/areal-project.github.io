@@ -10,5 +10,17 @@
   {
     "title": "多模态 Agent RL 的系统设计与优化",
     "href": "https://zhuanlan.zhihu.com/p/2117297052774295523"
+  },
+  {
+    "title": "Everything is Benchmark：AReaL-RSI 的探索与实践",
+    "href": "https://zhuanlan.zhihu.com/p/2118113753661170973"
+  },
+  {
+    "title": "AReaL-RSI 中的 Multi-Agent 协作设计与 Test-Time Scaling",
+    "href": "https://zhuanlan.zhihu.com/p/2118103850645247213"
+  },
+  {
+    "title": "如何用RSI技术迭代出SOTA表现的Agent：AReaL-Harness的自迭代演进",
+    "href": "https://zhuanlan.zhihu.com/p/2118761254621925636"
   }
 ]
